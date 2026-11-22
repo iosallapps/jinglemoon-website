@@ -1,0 +1,21 @@
+# JingleMoon
+
+> JingleMoon: Santa Tracker is a Christmas app for families on iPhone and iPad, by Visto Apps (https://vistoapps.com). Children follow Santa's sleigh on a 3D night globe, chat with Santa, write him a letter and visit Santa's Workshop. No ads, no tracking, no account.
+
+The flight: Practice Flight plays Santa's whole journey any day in December, with a golden trail behind the sleigh. On Christmas Eve the same journey becomes the live flight, with a close-up of the chosen city on Apple Maps. The family picks the city; the app never asks for location. Santa's route is simulated for fun. Home Screen widgets and a live Lock Screen countdown count down to Christmas Eve.
+
+The chat: Santa answers in warm written replies that stay on Christmas. Replies are written in advance and kept kind and on topic; where Apple's on-device model is available it can help write replies in reviewed languages, and nothing is sent to a server. The chat never asks for names or contact details.
+
+The letter: the child writes to Santa and gets a reply plus a Nice List certificate with their name. Delivery is pretend; the letter stays on the phone.
+
+Santa's Workshop sells optional one-time purchases that never renew: keepsakes, reindeer adoptions, Santa's Visit to your home city, the Christmas Eve Magic Kit printables, an Advent Magic Calendar and snow globes. A Video Call from Santa is a separate one-time purchase: a pre-recorded, animated call in English that plays on the device, with no live person, microphone or camera.
+
+Free to download with a small free allowance. An optional upgrade (weekly, monthly or yearly auto-renewing subscription, or a one-time lifetime purchase) unlocks unlimited chats, unlimited letters and every certificate design. Names, letters and chats stay on the device; anonymous usage statistics are sent only if a parent turns them on. Translated into 45 languages.
+
+## Pages
+- [Home](https://jinglemoon.com/)
+- [Support](https://jinglemoon.com/support.html)
+- [Privacy Policy](https://jinglemoon.com/privacy.html)
+- [Terms of Use](https://jinglemoon.com/terms.html)
+- [App Store](https://apps.apple.com/app/id6829834796)
+- [More apps by Visto Apps](https://vistoapps.com/apps.html)
