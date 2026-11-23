@@ -26,3 +26,5 @@ Not added: app-ads.txt. The app shows no ads, so there is no ad seller to author
 The App Store badge is not a link yet (id 6829834796 is not live). When it is, turn the two `.soon` notes into links to https://apps.apple.com/app/id6829834796.
 
 Legal pages: privacy, terms and support keep their exact wording and headings; only the layout changed.
+
+Android (2026-11-23): Google Play "Coming soon" badges sit next to the App Store buttons. When the app is live on Play, follow the ANDROID LAUNCH comments in index.html (make them links to https://play.google.com/store/apps/details?id=com.iosallapps.jinglemoon), drop "coming soon to Android" from the footers and llms.txt, and add "Android" to the JSON-LD operatingSystem.

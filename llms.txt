@@ -1,6 +1,6 @@
 # JingleMoon
 
-> JingleMoon: Santa Tracker is a Christmas app for families on iPhone and iPad, by Visto Apps (https://vistoapps.com). Children follow Santa's sleigh on a 3D night globe, chat with Santa, write him a letter and visit Santa's Workshop. No ads, no tracking, no account.
+> JingleMoon: Santa Tracker is a Christmas app for families on iPhone and iPad (coming soon to Android), by Visto Apps (https://vistoapps.com). Children follow Santa's sleigh on a 3D night globe, chat with Santa, write him a letter and visit Santa's Workshop. No ads, no tracking, no account.
 
 The flight: Practice Flight plays Santa's whole journey any day in December, with a golden trail behind the sleigh. On Christmas Eve the same journey becomes the live flight, with a close-up of the chosen city on Apple Maps. The family picks the city; the app never asks for location. Santa's route is simulated for fun. Home Screen widgets and a live Lock Screen countdown count down to Christmas Eve.
 
