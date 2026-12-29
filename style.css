@@ -116,14 +116,14 @@ p{margin:0 0 var(--space-3);text-wrap:pretty}
 .btn-ghost{font-family:var(--font-sans);font-weight:600;font-size:var(--step--1);letter-spacing:0;background:rgba(255,199,114,.06);box-shadow:0 0 0 1px rgba(255,199,114,.45)}
 .soon{display:inline-flex;align-items:center;gap:.7rem;min-height:3.25rem;padding:.55rem 1.15rem .55rem .65rem;border-radius:1rem;background:#0b0507;color:var(--cream);
   box-shadow:0 0 0 1px rgba(255,255,255,.22),0 10px 30px -12px rgba(0,0,0,.9)}
-.soon img{width:2.2rem;height:2.2rem;border-radius:.55rem}
 .soon svg{width:2.2rem;height:2.2rem;flex:none}
 .store-next{opacity:.82;cursor:default}
 .soon small{display:block;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-muted);line-height:1.2}
 .soon b{display:block;font-size:1rem;line-height:1.2;font-weight:700}
-a.store{text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
-a.store:hover{transform:translateY(-1px);box-shadow:0 0 0 1px rgba(255,199,114,.6),0 10px 30px -12px rgba(0,0,0,.9)}
-a.store:focus-visible{outline:2px solid var(--gold-400);outline-offset:3px}
+/* Apple's official App Store badge, as supplied: 52px in the page, 40px in the header */
+.store-badge{display:inline-block;line-height:0;border-radius:8px}
+.store-badge img{width:auto;height:52px}
+.store-badge:focus-visible{outline:2px solid var(--gold-400);outline-offset:3px}
 .season{display:grid;gap:var(--space-3);max-width:46rem;margin:var(--space-5) auto 0;padding:0;list-style:none;text-align:left}
 .season li{display:grid;align-content:start;gap:.3rem;padding:var(--space-3) var(--space-4)}
 .season b{font-family:var(--font-display,inherit);color:var(--gold-100)}
@@ -442,14 +442,15 @@ a.store:focus-visible{outline:2px solid var(--gold-400);outline-offset:3px}
 .no-js .menu-btn{display:none!important}
 .moon{box-shadow:0 0 30px 8px rgba(255,220,150,.55),0 0 90px 30px rgba(255,180,80,.28),0 0 200px 80px rgba(255,160,60,.12)}
 
-/* ---------- phones: App Store button in the header, store badge above the globe ---------- */
-.site-header .header-get{display:none}
+/* ---------- App Store badge in the header; on phones the hero badge sits above the globe ---------- */
+.site-header .header-get{flex:none;order:1}
+.site-header .header-get img{height:40px}
 @media (max-width:47.99rem){
-  .site-header .header-get{display:inline-flex;flex:none;min-height:2.5rem;padding:.5rem 1rem;font-size:.95rem}
+  .site-header .header-get{order:0}
   .hero-grid{grid-template-areas:"copy" "actions" "stage" "count"}
   .hero-actions{display:contents}
   .hero .cta-row{grid-area:actions}
-  .hero .cta-row .store{order:-1}
+  .hero .cta-row .store-badge{order:-1}
   .hero-actions .countdown{grid-area:count;justify-self:center;width:100%;max-width:36rem;text-align:center}
 }
 @media (max-width:27rem){
@@ -458,8 +459,5 @@ a.store:focus-visible{outline:2px solid var(--gold-400);outline-offset:3px}
 }
 @media (max-width:23.4375rem){
   .site-header .wrap{width:calc(100% - 1.5rem);gap:.5rem}
-  .site-header .brand{gap:.4rem}
-  .site-header .brand img{width:2rem;height:2rem}
-  .site-header .brand span{font-size:1.1rem}
-  .site-header .header-get{padding:.5rem .75rem;font-size:.875rem}
+  .site-header .brand span{display:none}
 }
